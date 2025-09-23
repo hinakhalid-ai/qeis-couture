@@ -5,3 +5,4 @@ export default defineConfig({
   plugins: [react()],
   base: './', // relative paths for Vercel deployment
 })
+base: process.env.VITE_BASE_PATH ||" / /qeis-couture",
